@@ -21,16 +21,16 @@ The site compares ten repositories, with direct links to their source, usage exa
 
 | Repository | Stars snapshot | Main pattern |
 |---|---:|---|
-| [PandasAI](https://github.com/Sinaptik-AI/pandas-ai) | 24.0k | Generated Python analysis and chart code |
-| [Vanna](https://github.com/vanna-ai/vanna) | 23.8k | SQL generation plus optional Plotly code |
-| [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | 20.4k | Data-agent workflow with SQL and visualization components |
-| [WrenAI](https://github.com/Canner/WrenAI) | 18.6k | Semantic layer, SQL, and generated BI views |
-| [Data Formulator](https://github.com/microsoft/data-formulator) | 17.8k | Agent workflow and structured chart specs |
+| [PandasAI](https://github.com/Sinaptik-AI/pandas-ai) | 24.0k | Generated Python analysis; chart results returned as `ChartResponse` |
+| [Vanna](https://github.com/vanna-ai/vanna) | 23.8k | Vanna 2.0 tool-generated Plotly components; legacy API generated code |
+| [DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | 20.4k | Data-agent workflows, ECharts options, and saved dashboard schemas |
+| [WrenAI](https://github.com/Canner/WrenAI) | 18.6k | OSS GenBI apps over MDL; separate Commercial chart API |
+| [Data Formulator](https://github.com/microsoft/data-formulator) | 17.8k | Agent transform code and structured chart request |
 | [Evidence](https://github.com/evidence-dev/evidence) | 7.2k | SQL and chart components; AI authoring is Studio-only |
 | [Flint](https://github.com/microsoft/flint-chart) | 4.7k | Semantic chart specs compiled by renderers |
 | [AntV MCP Server Chart](https://github.com/antvis/mcp-server-chart) | 4.4k | Typed MCP chart-generation tool calls |
 | [LIDA](https://github.com/microsoft/lida) | 3.3k | Generated, executed, edited, and evaluated chart code |
-| [Lumen](https://github.com/holoviz/lumen) | 380 | Agent-authored YAML, SQL/Python pipelines, rendered dashboards |
+| [Lumen](https://github.com/holoviz/lumen) | 380 | SQL and chart specs; YAML dashboard specs rendered by Lumen |
 
 Counts are rounded and should be checked against GitHub before reuse. The guide is a curated shortlist of popular and implementation-relevant chart and dashboard projects, not a claim that these are the ten largest repositories on GitHub. Some entries are renderers or dashboard frameworks rather than standalone AI products; the page labels those boundaries.
 
